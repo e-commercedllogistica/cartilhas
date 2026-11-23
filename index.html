@@ -334,7 +334,8 @@ button.principal:hover, button.principal:focus-visible { filter: brightness(1.08
         <ul><li>No Controle de Pacotes, sub-módulo <b>Lançamento de avarias</b>: registre o pacote e classifique a avaria.</li><li>Poste no grupo NC com <b>fotos detalhadas</b> da avaria.</li></ul>
         <div class="onde">Reportar em <span class="grupo">NC</span></div>
         <div class="acoes"><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSewcyYYBtYORQIc01-8KhFwsMLhG8YX1YNkfYCn6ckqOG4_YQ/viewform" target="_blank" rel="noopener">Abrir Controle de Pacotes</a></div>
-        <div class="aviso atencao"><b class="tag">Atenção</b>Lançando <b>durante a expedição</b>, fica registrado que o pacote <b>já chegou avariado</b> ao XPT.</div></li>
+        <div class="aviso atencao"><b class="tag">Atenção</b>Lançando <b>durante a expedição</b>, fica registrado que o pacote <b>já chegou avariado</b> ao XPT.</div>
+        <div class="aviso critico"><b class="tag">Observação</b>Pacotes avariados devem ser <b>devolvidos no mesmo dia!!</b></div></li>
     </ol>
   </section>
 
@@ -379,6 +380,7 @@ button.principal:hover, button.principal:focus-visible { filter: brightness(1.08
         <p>Objetivo: garantir que os pacotes sejam enviados corretamente e no prazo.</p>
         <div class="acoes"><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSewcyYYBtYORQIc01-8KhFwsMLhG8YX1YNkfYCn6ckqOG4_YQ/viewform" target="_blank" rel="noopener">Abrir Controle de Pacotes</a></div>
         <div class="aviso atencao"><b class="tag">Atenção</b>Informe <b>sempre</b> a placa do veículo.</div>
+        <div class="aviso critico"><b class="tag">Observação</b>Pacotes avariados devem ser <b>devolvidos no mesmo dia!!</b></div>
         <p class="erro"><b>Erro comum:</b> deixar o avariado no XPT esperando. Avariado entra na devolução: ele sempre volta ao SVC.</p></li>
       <li class="passo"><h3>Insucessos de ontem em "Despachar"</h3><p>Todo insucesso do dia anterior precisa estar com status <b>Despachar</b>. Se não estiver, peça a mudança de status.</p>
         <div class="onde">Pedir em <span class="grupo">NC</span></div></li>
@@ -484,7 +486,7 @@ button.principal:hover, button.principal:focus-visible { filter: brightness(1.08
       <thead><tr><th>Situação</th><th>Prazo</th><th>O que fazer</th></tr></thead>
       <tbody>
         <tr><td><b>Faltante subido depois da expedição</b></td><td class="prazo">Na hora</td><td>Vira perdido em rota. Reporte faltante sempre durante a expedição.</td></tr>
-        <tr><td><b>Avariado no XPT</b></td><td class="prazo">3 dias</td><td>Avariado sempre volta ao SVC. Lance em Lançamento de avarias durante a expedição, com fotos no grupo NC, e devolva no mesmo dia (Devolução - Expedição via XPT). Parado 3 dias no XPT vira risco de desconto.</td></tr>
+        <tr><td><b>Avariado no XPT</b></td><td class="prazo">Mesmo dia</td><td>Avariado sempre volta ao SVC. Lance em Lançamento de avarias durante a expedição, com fotos no grupo NC, e devolva no mesmo dia (Devolução - Expedição via XPT). Parado 3 dias no XPT vira risco de desconto.</td></tr>
         <tr><td><b>Recusado / mudou de endereço</b></td><td class="prazo">No dia</td><td>Preencha o formulário antes de pedir o fechamento. Sem ele, a rota não fecha.</td></tr>
         <tr><td><b>Faltante</b></td><td class="prazo">3 dias</td><td>Pode reaparecer em até 3 dias. Confira palete e galpão, cobre no grupo, abra NC com print. Sem localizar, vira Perdido.</td></tr>
         <tr><td><b>Baixa definitiva</b> (endereço incorreto, área inacessível, outra área)</td><td class="prazo">2 dias</td><td>Faça o ativo com o cliente (ligação ou mensagem). Sem evolução em 2 dias, vira devolução.</td></tr>
@@ -516,7 +518,7 @@ button.principal:hover, button.principal:focus-visible { filter: brightness(1.08
           <label><input type="checkbox" id="c9"><span>Faltantes durante a expedição: formulário NC, grupo NC e grupo Operacional</span></label>
           <label><input type="checkbox" id="c10"><span>Veículos conferidos: setas, farol, pneus, documento, CNH e modal</span></label>
           <label><input type="checkbox" id="c25"><span>Aduana: 100% dos pacotes bipados durante a expedição</span></label>
-          <label><input type="checkbox" id="c11"><span>Devoluções (avariados inclusos) bipadas em Devolução - Expedição via XPT, com a placa do veículo; insucessos de ontem em "Despachar" (pedido no NC)</span></label>
+          <label><input type="checkbox" id="c11"><span>Devoluções (avariados inclusos, sempre no mesmo dia) bipadas em Devolução - Expedição via XPT, com a placa do veículo; insucessos de ontem em "Despachar" (pedido no NC)</span></label>
         </fieldset>
         <fieldset><legend>Depois da saída das rotas</legend>
           <label><input type="checkbox" id="c20"><span>Inventário XPT: todos os pacotes que estão no XPT bipados, depois de todos os veículos de LM expedidos</span></label>
